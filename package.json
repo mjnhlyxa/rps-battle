@@ -1,0 +1,19 @@
+{
+  "name": "rps-battle",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/web",
+    "apps/api"
+  ],
+  "scripts": {
+    "dev": "bun run --filter web dev",
+    "dev:api": "bun run --filter api dev",
+    "build": "bun run --filter web build",
+    "lint": "bun run --filter web lint",
+    "type-check": "bun run --filter web type-check"
+  },
+  "devDependencies": {
+    "@types/uuid": "^10.0.0"
+  }
+}
